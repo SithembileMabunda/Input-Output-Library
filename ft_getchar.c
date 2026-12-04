@@ -7,6 +7,6 @@ int  ft_getchar(void)
 
   r = read(0, &c, 1);
   if (r == 1)
-    return (1);
-  return (0);
+    return (int(c));
+  return (-1);
 }
