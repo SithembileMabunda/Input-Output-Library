@@ -1,6 +1,6 @@
 #include "my_stdio.h"
 
-int  ft_fputs(const char *c, int fd)
+int  ft_fputc(const char *c, int fd)
 {
   if (c == NULL)
     return (NULL);
